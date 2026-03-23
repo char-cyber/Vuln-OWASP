@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OWASP</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <form method="POST" action="validate.php" id="form">
+          <label for="usrname">Username</label>
+          <input type="text" id="usrname" name="usrname" required>
+      
+          <label for="psw">Password</label>
+          <input type="password" id="psw" name="psw" required>
+      
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+      
+      <div id="message">
+        <h3>Password must contain the following:</h3>
+        <p id="letter" class="invalid">A <b>lowercase</b> letter</p>
+        <p id="capital" class="invalid">A <b>capital (uppercase)</b> letter</p>
+        <p id="number" class="invalid">A <b>number</b></p>
+        <p id="length" class="invalid">Minimum <b>8 characters</b></p>
+      </div>
+      <div id="u-message">
+        <h3>Email must contain the following: @</h3>
+        <p id="valid-email" class="invalid">Valid Email</b></p>
+      </div>
+      <script src="form.js"></script>
+</body>
+</html>
